@@ -1,0 +1,18 @@
+[project]
+name = "lawsp"
+version = "0.1.0"
+description = "Local API & Webhook Security Proxy — intercepts local HTTP traffic and flags leaked secrets, missing OWASP headers, weak JWTs, and verbose error leaks in real time."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lawsp = "lawsp.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["lawsp", "lawsp.checks"]
